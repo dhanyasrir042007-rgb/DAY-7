@@ -1,0 +1,23 @@
+import java.util.*;
+
+class Main
+{
+public static void main(String args[])
+{
+    Scanner sc=new Scanner(System.in);
+    List<String> csbs =new ArrayList<>();
+    csbs.add("dhanya");
+    csbs.add("visi");
+    csbs.add("venus");
+    csbs.add("jaisri");
+    List<String> ece =new ArrayList<>();
+    ece.add("bavana");
+    ece.add("balachitra");
+    System.out.println("CSBS: "+csbs);
+    System.out.println("Ece:"+ece);
+    List<List<String>> dept=new ArrayList<>();
+    dept.add(csbs);
+    dept.add(ece);
+    System.out.println("All dep:"+dept);
+}
+}

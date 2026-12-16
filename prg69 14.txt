@@ -1,0 +1,29 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : ");
+int no=sc.nextInt();
+sc.nextLine();
+ArrayList<String> Ist1=new ArrayList<>();
+for(int i = 1; i<=no;i++)
+{
+System.out.print("Enter Name " + i + " : ");
+Ist1.add(sc.nextLine());
+}
+System.out.println("Students List: "+Ist1); // display list a
+System.out.print("Enter name to remove: ");
+Ist1.remove(sc.nextLine());
+System.out.println("List after removed students: " + Ist1);
+Collections. sort(Ist1);
+System.out.println("List after Sorted students: " + Ist1);
+Collections. reverse(Ist1);
+System.out.println("List after reversed students: " + Ist1);
+System.out.println("Total students: " + Ist1.size());
+System.out.print("Enter index to get Student: ");
+int idx=sc.nextInt();
+System.out.println("Searched Student:"+ Ist1.get(idx));
+    //ArrayList support duplicate elements.
+}
+}

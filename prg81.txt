@@ -1,0 +1,18 @@
+import java.util.*;
+
+class Main
+{
+public static void main(String args[])
+{
+    Scanner sc=new Scanner(System.in);
+    LinkedHashSet<String> csbs =new LinkedHashSet<>();
+    csbs.add("dhanya");
+    csbs.add("visi");
+    csbs.add("venus");
+    csbs.add("jaisri");
+    csbs.addFirst("dhivya");
+    csbs.addLast("kanshika");
+    System.out.println("CSBS: "+csbs);
+
+}
+}

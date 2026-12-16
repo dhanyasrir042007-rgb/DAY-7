@@ -1,0 +1,18 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+      HashSet Ist=new HashSet();
+      System.out.print("Enter the No.: ");
+      int no=sc.nextInt();
+      for(int i=1;i<=no;i++){
+        System.out.print("Enter Elements "+i+":");
+        Ist.add(sc.next());
+      }
+      for(Object o:Ist){
+        System.out.println(o.toString());
+      }
+    }
+    //ArrayList support duplicate elements.
+}

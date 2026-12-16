@@ -1,0 +1,24 @@
+import java.util.*;
+
+public class Main {
+   
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int no=sc.nextInt();
+sc.nextLine();
+ArrayList<String> Ist1=new ArrayList<>();
+for(int i = 1; i <=  no;i++)
+{
+System.out.print("Enter Name "+i+": ");
+Ist1.add(sc.nextLine());
+}
+System.out.println("Students List: " +Ist1);
+for(int i = 1 ;i <= 5; i++)
+ {
+Collections.shuffle(Ist1);
+System.out.println("List after Shuffle: " + Ist1);
+}
+}
+}

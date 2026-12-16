@@ -1,0 +1,18 @@
+import java.util.*;
+
+class Main
+{
+public static void main(String args[])
+{
+    Scanner sc=new Scanner(System.in);
+    LinkedList<String> csbs =new LinkedList<>();
+    csbs.add("dhanya");
+    csbs.add("visi");
+    csbs.add("venus");
+    csbs.add("jaisri");
+    csbs.addFirst("venus");
+    csbs.addLast("jaisri");
+    System.out.println("CSBS: "+csbs);
+
+}
+}
